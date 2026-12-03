@@ -21,6 +21,12 @@ jobs:
             model_tag_name: minishlab-potion-multilingual-128M
           - model_name: minishlab/potion-retrieval-32M
             model_tag_name: minishlab-potion-retrieval-32M
+          - model_name: minishlab/blink-8M
+            model_tag_name: minishlab-blink-8M
+          - model_name: minishlab/blink-code-16M
+            model_tag_name: minishlab-blink-code-16M
+          - model_name: minishlab/blink-multilingual-64M
+            model_tag_name: minishlab-blink-multilingual-64M
     env:
       LOCAL_REPO: model2vec-inference
       REMOTE_REPO: semitechnologies/model2vec-inference
