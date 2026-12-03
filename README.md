@@ -23,6 +23,9 @@ and the pre-built Docker images containing these models are notably compact in s
 |[`potion-base-4M`](https://huggingface.co/minishlab/potion-base-4M)|English|`semitechnologies/model2vec-inference:minishlab-potion-base-4M`|
 |[`potion-base-8M`](https://huggingface.co/minishlab/potion-base-8M)|English|`semitechnologies/model2vec-inference:minishlab-potion-base-8M`|
 |[`potion-base-32M`](https://huggingface.co/minishlab/potion-base-32M)|English|`semitechnologies/model2vec-inference:minishlab-potion-base-32M`|
+|[`blink-8M`](https://huggingface.co/minishlab/blink-8M)|English|`semitechnologies/model2vec-inference:minishlab-blink-8M`|
+|[`blink-code-16M`](https://huggingface.co/minishlab/blink-code-16M)|Code|`semitechnologies/model2vec-inference:minishlab-blink-code-16M`|
+|[`blink-multilingual-64M`](https://huggingface.co/minishlab/blink-multilingual-64M)|Multilingual|`semitechnologies/model2vec-inference:minishlab-blink-multilingual-64M`|
 
 🔗 Useful Resources
 --------------------
